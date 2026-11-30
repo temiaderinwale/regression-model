@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+scikit-learn>=1.4
+xgboost
+lightgbm
+joblib

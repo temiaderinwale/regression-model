@@ -1,0 +1,17 @@
+{
+  "dataset_file": "data\\train.csv",
+  "dataset_rows": 1460,
+  "predictor_columns_before_encoding": 79,
+  "numeric_predictor_columns": 35,
+  "categorical_predictor_columns": 44,
+  "target": "SalePrice",
+  "target_transform_during_training": "log1p followed by standardisation; predictions are inverse-transformed to SalePrice units",
+  "split_method": "two-stage shuffled random split",
+  "train_rows": 876,
+  "validation_rows": 292,
+  "test_rows": 292,
+  "train_fraction_actual": 0.6,
+  "validation_fraction_actual": 0.2,
+  "test_fraction_actual": 0.2,
+  "random_state": 42
+}

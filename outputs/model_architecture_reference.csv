@@ -1,0 +1,21 @@
+Model,Architecture_summary
+Linear Regression,Fits a linear weighted sum of the input features by minimizing squared errors.
+Ridge Regression,"Linear regression with L2 regularization, which shrinks large coefficients."
+Lasso Regression,"Linear regression with L1 regularization, which can shrink some coefficients to zero."
+Elastic Net,Linear model combining L1 and L2 regularization.
+Bayesian Ridge,Linear regression with Bayesian priors on coefficient values and estimated noise precision.
+Huber Regression,Robust linear regression using squared loss for small errors and a less-sensitive loss for large errors.
+K-Nearest Neighbours,"Predicts from nearby training examples, averaging neighbours with optional distance weighting."
+Support Vector Regression,Fits a function within an error margin; the RBF kernel can model nonlinear patterns.
+Decision Tree,Recursively splits feature space into regions and predicts a value within each leaf.
+Random Forest,Averages many decision trees trained on bootstrapped samples and random feature subsets.
+Extra Trees,A tree ensemble that adds more randomness to split selection to reduce variance.
+Gradient Boosting,"Builds shallow trees sequentially, each correcting residual patterns left by earlier trees."
+HistGradientBoosting,Gradient-boosted trees that use histogram-binned feature values for efficient splits.
+AdaBoost,"Combines weak learners sequentially, increasing emphasis on examples that earlier learners fit poorly."
+Bagging Regressor,Fits multiple base estimators on resampled training subsets and averages their predictions.
+MLP Neural Network,"A feed-forward multilayer perceptron with hidden layers, nonlinear activations, and learned weights."
+Partial Least Squares,Projects correlated features into a smaller set of components chosen to explain feature-target relationships.
+Kernel Ridge Regression,Combines ridge-style regularisation with a kernel function to model nonlinear relationships.
+XGBoost,An optimized gradient-boosted decision-tree system with regularization and efficient tree construction.
+LightGBM,A gradient-boosted tree framework that grows trees leaf-wise and uses histogram-based split finding.
